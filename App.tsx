@@ -476,7 +476,7 @@ export default function App() {
                   <div className="absolute inset-0 border border-neon-green/30 rotate-3"></div>
                   <div className="absolute inset-0 border border-white/10 -rotate-3"></div>
                   <img 
-                    src="bibek_mandal_image.jpg" 
+                    src="/bibek_mandal_image.jpg"
                     alt="Bibek Mandal" 
                     className="w-full h-full object-cover contrast-125 brightness-100 hover:grayscale transition-all duration-700 p-4"
                     referrerPolicy="no-referrer"
